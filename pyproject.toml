@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scpbmc"
+version = "1.0.0"
+description = "Reusable steps for a 10X PBMC single-cell RNA-seq analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["scanpy>=1.10", "anndata>=0.10", "leidenalg>=0.10", "pandas", "numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["scpbmc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

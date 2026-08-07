@@ -1,0 +1,17 @@
+cluster	cell_type	best_match	score	margin	n_cells
+8	Proliferating	Proliferating	0.783	0.165	181
+4	CD4 T	CD4 T	0.785	0.25	1742
+6	pDC	pDC	2.1	0.825	12
+3	NK	NK	1.633	1.074	2693
+14	CD14 Monocyte	CD14 Monocyte	1.291	1.147	112
+5	B	B	1.512	1.294	1307
+2	CD14 Monocyte	CD14 Monocyte	1.678	1.305	221
+12	CD16 Monocyte	CD16 Monocyte	1.831	1.352	402
+0	CD14 Monocyte	CD14 Monocyte	1.984	1.523	1817
+15	CD14 Monocyte	CD14 Monocyte	2.13	1.78	370
+13	CD14 Monocyte	CD14 Monocyte	2.393	2.025	268
+9	CD14 Monocyte	CD14 Monocyte	2.41	2.07	391
+11	CD14 Monocyte	CD14 Monocyte	2.672	2.302	371
+10	CD14 Monocyte	CD14 Monocyte	2.977	2.833	137
+1	Platelet	Platelet	3.405	3.075	840
+7	Erythroid	Erythroid	5.486	5.423	250

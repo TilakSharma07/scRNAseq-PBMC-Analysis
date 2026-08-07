@@ -1,0 +1,14 @@
+name: scrna
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - scanpy
+  - anndata
+  - leidenalg
+  - python-igraph
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - h5py
+  - pytest

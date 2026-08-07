@@ -1,0 +1,123 @@
+{
+  "resolution": 0.5,
+  "seed": 0,
+  "input_cells": 15738,
+  "input_genes": 33538,
+  "qc": {
+    "cells_before": 15738,
+    "removed_few_genes": 2271,
+    "removed_many_genes": 315,
+    "removed_high_mito": 2971,
+    "cells_after": 11114,
+    "min_genes": 200,
+    "max_genes": 3998,
+    "max_pct_mt": 21.83,
+    "genes_before": 33538,
+    "genes_after": 19386,
+    "min_cells": 3
+  },
+  "n_clusters": 16,
+  "cell_types": {
+    "CD14 Monocyte": 3687,
+    "NK": 2693,
+    "CD4 T": 1742,
+    "B": 1307,
+    "Platelet": 840,
+    "CD16 Monocyte": 402,
+    "Erythroid": 250,
+    "Proliferating": 181,
+    "pDC": 12
+  },
+  "composition_test": [
+    {
+      "cell_type": "Platelet",
+      "median_covid_pct": 7.65,
+      "median_healthy_pct": 1.27,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 42.0,
+      "pvalue": 0.005860805860805861,
+      "padj": 0.03959271267549927
+    },
+    {
+      "cell_type": "pDC",
+      "median_covid_pct": 0.0,
+      "median_healthy_pct": 0.26,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 3.0,
+      "pvalue": 0.008798380594555393,
+      "padj": 0.03959271267549927
+    },
+    {
+      "cell_type": "CD16 Monocyte",
+      "median_covid_pct": 0.39,
+      "median_healthy_pct": 6.11,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 5.0,
+      "pvalue": 0.026373626373626374,
+      "padj": 0.07912087912087912
+    },
+    {
+      "cell_type": "NK",
+      "median_covid_pct": 17.34,
+      "median_healthy_pct": 35.85,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 6.0,
+      "pvalue": 0.03956043956043956,
+      "padj": 0.089010989010989
+    },
+    {
+      "cell_type": "CD4 T",
+      "median_covid_pct": 14.93,
+      "median_healthy_pct": 24.24,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 12.0,
+      "pvalue": 0.22564102564102564,
+      "padj": 0.40615384615384614
+    },
+    {
+      "cell_type": "Proliferating",
+      "median_covid_pct": 2.01,
+      "median_healthy_pct": 0.92,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 31.0,
+      "pvalue": 0.27985347985347986,
+      "padj": 0.4197802197802198
+    },
+    {
+      "cell_type": "CD14 Monocyte",
+      "median_covid_pct": 29.82,
+      "median_healthy_pct": 26.22,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 29.0,
+      "pvalue": 0.4117216117216117,
+      "padj": 0.5293563579277865
+    },
+    {
+      "cell_type": "Erythroid",
+      "median_covid_pct": 0.14,
+      "median_healthy_pct": 0.17,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 18.5,
+      "pvalue": 0.6858304344516057,
+      "padj": 0.7531135531135531
+    },
+    {
+      "cell_type": "B",
+      "median_covid_pct": 10.83,
+      "median_healthy_pct": 9.75,
+      "n_covid": 11,
+      "n_healthy": 4,
+      "u_statistic": 25.0,
+      "pvalue": 0.7531135531135531,
+      "padj": 0.7531135531135531
+    }
+  ]
+}
