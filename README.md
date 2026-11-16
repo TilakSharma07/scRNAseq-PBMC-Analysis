@@ -1,5 +1,7 @@
 # Single-Cell PBMC Atlas of COVID-19 and Influenza
 
+[![CI](https://github.com/TilakSharma07/scRNAseq-PBMC-Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/TilakSharma07/scRNAseq-PBMC-Analysis/actions/workflows/ci.yml)
+
 Single-cell RNA-seq analysis of peripheral blood mononuclear cells from
 COVID-19 patients, influenza patients, and healthy donors. Runs end-to-end from
 the public 10x matrix through QC, clustering, marker-based cell-type
