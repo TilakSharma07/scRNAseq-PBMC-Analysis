@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "scRNAseq-PBMC-Analysis: Single-cell PBMC atlas across three donor groups with donor-level composition testing"
+type: software
+authors:
+  - given-names: Tilak
+    family-names: Sharma
+    email: tilaksharma273@gmail.com
+    affiliation: "Independent researcher, Baran, Rajasthan, India"
+    orcid: "https://orcid.org/0009-0002-8764-904X"
+repository-code: "https://github.com/TilakSharma07/scRNAseq-PBMC-Analysis"
+url: "https://tilaksharma07.github.io"
+license: MIT
+keywords:
+  - "single-cell RNA-seq"
+  - "Scanpy"
+  - "PBMC"
+  - "GSE149689"
+  - "Leiden clustering"
